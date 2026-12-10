@@ -4,7 +4,7 @@ A project for [Embassy](https://embassy.hackclub.com)
 ![HackATime](https://hackatime.hackclub.com/api/v1/badge/U09TNMQ9MCZ/crislazy/webmastersid)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-**Live site:** [https://id.webcris.icu](https://id.webcris.icu)
+**Live site:** [https://id.p.crislzy.xyz](https://id.p.crislzy.xyz)
 
 ## Run locally
 
